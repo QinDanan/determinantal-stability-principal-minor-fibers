@@ -1,0 +1,17 @@
+cff-version: "1.2.0"
+message: "Please cite the paper using the preferred citation below."
+title: "Determinantal Stability Order, Principal-Minor Fibers, and Disproof of Borcea–Brändén–Liggett Question 4.1"
+authors:
+  - family-names: Cao
+    given-names: Sen
+repository-code: "https://github.com/QinDanan/determinantal-stability-principal-minor-fibers"
+preferred-citation:
+  type: unpublished
+  title: "Determinantal Stability Order, Principal-Minor Fibers, and Disproof of Borcea–Brändén–Liggett Question 4.1"
+  authors:
+    - family-names: Cao
+      given-names: Sen
+  year: 2026
+  version: v3
+  url: "https://zenodo.org/records/24966028"
+  doi: "10.5281/zenodo.24966028"
